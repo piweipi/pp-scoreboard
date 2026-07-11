@@ -1,0 +1,17 @@
+# 上传到 GitHub 说明
+
+1. 打开 https://github.com/new
+2. 仓库名建议: pp-scoreboard
+3. 选 Public，不要勾选 README（本地已有）
+4. Add file -> Upload files，上传本文件夹全部内容（含 exe）
+5. Commit 到 main
+
+## Release（推荐单独发 exe）
+
+1. 仓库页 -> Releases -> Create a new release
+2. Tag: v3.0.3
+3. Title: PP比分板 V3.0.3
+4. 说明可粘贴 CHANGELOG.md 中 V3.0.3 段落
+5. 上传附件: PP比分板V3.0.3.exe
+
+建议地址: https://github.com/piweipi/pp-scoreboard
